@@ -2,6 +2,8 @@
 
 LNReader-compatible plugin repository for **KittsReader** (`t3hkitty/kittsreader`).
 
+> **Credits:** All of the real, hard base work was done by the [`lnreader/lnreader-plugins`](https://github.com/lnreader/lnreader-plugins) (MIT) contributors and [`izoreal/OpenlibExtended`](https://github.com/izoreal/OpenlibExtended) (AGPL-3.0). **Antigravity (AGY)** just helped a code-hating kitty assemble these extensions on top.
+
 ## Plugin Repositories
 
 Import these URLs inside **kittsreader / LNReader** under **Settings → Repositories → Add Repository**:
