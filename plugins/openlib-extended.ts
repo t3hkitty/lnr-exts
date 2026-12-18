@@ -72,12 +72,26 @@ async function fetchHtml(url: string): Promise<string> {
   return body;
 }
 
+export interface OpenlibMirrorOptions {
+  id: string;
+  name: string;
+  site: string;
+  version?: string;
+}
+
 class OpenlibExtendedPlugin {
-  public readonly id = 'openlib-extended';
-  public readonly name = 'OpenlibExtended';
-  public readonly version = '1.0.0';
-  public readonly site = 'https://annas-archive.org';
+  public readonly id: string;
+  public readonly name: string;
+  public readonly version: string;
+  public readonly site: string;
   public readonly icon = 'src/en/openlib/icon.png';
+
+  constructor(opts: OpenlibMirrorOptions) {
+    this.id = opts.id;
+    this.name = opts.name;
+    this.site = opts.site;
+    this.version = opts.version ?? '1.0.1';
+  }
 
   public readonly filters: Record<string, PluginFilter> = {
     type: {
@@ -213,4 +227,13 @@ class OpenlibExtendedPlugin {
   }
 }
 
-export default new OpenlibExtendedPlugin();
+export function createOpenlibMirrorPlugin(opts: OpenlibMirrorOptions) {
+  return new OpenlibExtendedPlugin(opts);
+}
+
+export default createOpenlibMirrorPlugin({
+  id: 'openlib-extended',
+  name: 'OpenlibExtended (annas-archive.li)',
+  site: 'https://annas-archive.li',
+  version: '1.0.1',
+});

@@ -22,6 +22,7 @@ var __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "sy
 var openlib_extended_exports = {};
 __export(openlib_extended_exports, {
   CloudflareChallengeError: () => CloudflareChallengeError,
+  createOpenlibMirrorPlugin: () => createOpenlibMirrorPlugin,
   default: () => openlib_extended_default
 });
 module.exports = __toCommonJS(openlib_extended_exports);
@@ -54,11 +55,11 @@ async function fetchHtml(url) {
   return body;
 }
 var OpenlibExtendedPlugin = class {
-  constructor() {
-    __publicField(this, "id", "openlib-extended");
-    __publicField(this, "name", "OpenlibExtended");
-    __publicField(this, "version", "1.0.0");
-    __publicField(this, "site", "https://annas-archive.org");
+  constructor(opts) {
+    __publicField(this, "id");
+    __publicField(this, "name");
+    __publicField(this, "version");
+    __publicField(this, "site");
     __publicField(this, "icon", "src/en/openlib/icon.png");
     __publicField(this, "filters", {
       type: {
@@ -109,6 +110,10 @@ var OpenlibExtendedPlugin = class {
         ]
       }
     });
+    this.id = opts.id;
+    this.name = opts.name;
+    this.site = opts.site;
+    this.version = opts.version ?? "1.0.1";
   }
   async popularNovels(pageNo, options) {
     return this.searchNovels("a", pageNo, options);
@@ -177,5 +182,13 @@ var OpenlibExtendedPlugin = class {
     ].join("\n");
   }
 };
-var openlib_extended_default = new OpenlibExtendedPlugin();
+function createOpenlibMirrorPlugin(opts) {
+  return new OpenlibExtendedPlugin(opts);
+}
+var openlib_extended_default = createOpenlibMirrorPlugin({
+  id: "openlib-extended",
+  name: "OpenlibExtended (annas-archive.li)",
+  site: "https://annas-archive.li",
+  version: "1.0.1"
+});
 exports.default = module.exports.default || module.exports;
