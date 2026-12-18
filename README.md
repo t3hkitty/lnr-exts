@@ -13,12 +13,14 @@ Import these URLs inside **kittsreader / LNReader** under **Settings → Reposit
 * **Personal Extensions (`t3hkitty/lnr-exts`):**
   `https://raw.githubusercontent.com/t3hkitty/lnr-exts/main/.dist/plugins.min.json` *(update path once built/published)*
 
-## `plugins/openlib-extended.ts`
-- Derived from [`izoreal/OpenlibExtended`](https://github.com/izoreal/OpenlibExtended) (AGPL-3.0).
-- **Filter Mapping:** Maps `type`, `fileType`, `language`, and `sort` into LNReader `Picker` filters for `kittsreader`'s unified Browse/Filter mode.
-- **Mirror / Chapter Representation:** `parseNovel` exposes each mirror/format as a chapter entry; `parseChapter` returns a clean HTML mirror card with `data-kittsreader-epub-intake="true"`.
-- **Cloudflare Pass-Through:** Detects `403`/`503`/`429` and `cf-mitigated`/`cf-ray`/challenge markers, throwing `CloudflareChallengeError` so `kittsreader` surfaces the WebView prompt.
-- **Direct EPUB-Import Bridge:** `kittsreader` intercepts `.epub` download links from `openlib-extended` and routes them straight into local library import rather than rendering raw binary data as chapter text.
+## Active Plugins
+- `novelarchive.ts` (`novelarchive-st`)
+- `novelcodex.ts` (`novelcodex-org`)
+- `fullnovels.ts` (`fullnovels-com`)
+- `noveli.ts` (`noveli-to`)
+- `xnovel.ts` (`xnovel-me`)
+
+> **Note:** Anna's Archive / Open-SLUM plugins (`openlib-extended`, `annas-archive-*`, `welib-org`) were removed due to recent Cloudflare hardening.
 
 ## Attribution
 - Built to be compatible with [`lnreader/lnreader-plugins`](https://github.com/lnreader/lnreader-plugins) (MIT License).
