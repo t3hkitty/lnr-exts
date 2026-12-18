@@ -127,3 +127,4 @@ var NovelCodexPlugin = class {
   }
 };
 var novelcodex_default = new NovelCodexPlugin();
+exports.default = module.exports.default || module.exports;

@@ -127,3 +127,4 @@ var NovelArchivePlugin = class {
   }
 };
 var novelarchive_default = new NovelArchivePlugin();
+exports.default = module.exports.default || module.exports;

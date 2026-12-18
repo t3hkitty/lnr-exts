@@ -127,3 +127,4 @@ var NoveliPlugin = class {
   }
 };
 var noveli_default = new NoveliPlugin();
+exports.default = module.exports.default || module.exports;

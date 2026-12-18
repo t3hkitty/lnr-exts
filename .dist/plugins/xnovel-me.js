@@ -127,3 +127,4 @@ var XNovelPlugin = class {
   }
 };
 var xnovel_default = new XNovelPlugin();
+exports.default = module.exports.default || module.exports;

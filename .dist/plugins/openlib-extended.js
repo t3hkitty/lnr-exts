@@ -178,3 +178,4 @@ var OpenlibExtendedPlugin = class {
   }
 };
 var openlib_extended_default = new OpenlibExtendedPlugin();
+exports.default = module.exports.default || module.exports;

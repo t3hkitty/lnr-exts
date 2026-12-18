@@ -127,3 +127,4 @@ var FullNovelsPlugin = class {
   }
 };
 var fullnovels_default = new FullNovelsPlugin();
+exports.default = module.exports.default || module.exports;
