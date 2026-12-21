@@ -25,3 +25,11 @@ Import these URLs inside **kittsreader / LNReader** under **Settings → Reposit
 ## Attribution
 - Built to be compatible with [`lnreader/lnreader-plugins`](https://github.com/lnreader/lnreader-plugins) (MIT License).
 - Search, filter, and Cloudflare-challenge detection logic adapted from [`izoreal/OpenlibExtended`](https://github.com/izoreal/OpenlibExtended) (AGPL-3.0 License).
+
+## Pay It Forward (For Forks & Future Maintainers)
+
+If you fork this repo, make it your own! A few small favors help whoever picks it up next:
+
+- **Keep the context:** Leave `AGENTS.md` and `docs/decisions.md` intact, and append your own settled choices (`YYYY-MM-DD · Decision · Why · Rejected`) so future contributors—human or tooling—know what changed and why.
+- **Keep the credit:** Preserve existing `LICENSE` notices and FOSS attributions when rebranding or remixing.
+- **Share back if you can:** If you fix a bug, smooth out onboarding, or find a cleaner pattern, feel free to open a PR or drop a quick note upstream—even a small fix helps the next person who forks it.
